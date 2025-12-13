@@ -31,7 +31,7 @@ const perguntas = [
     },
     {
         pergunta: "Qual destes itens faz parte do uniforme escoteiro?",
-        opcoes: ["Lenço", "Boina", "Capacete"],
+        opcoes: ["Lenço", "Capa", "Capacete"],
         resposta: 0
     },
     {
